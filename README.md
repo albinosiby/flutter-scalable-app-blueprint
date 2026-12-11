@@ -1,13 +1,28 @@
-# Flutter Scalable App Blueprint
+# Reusable AI Agent Skills
 
-A reusable OpenCode skill for planning and building production-ready Flutter applications.
+Portable, reference-backed skills for AI coding agents. Each skill is written as Markdown with YAML frontmatter and a `SKILL.md` entry point. This format can be adapted for any agent that supports loading instruction skills; installation paths and discovery rules vary by agent.
 
-## Install in a project
+## Skills
 
-Copy `.opencode/skills/flutter-scalable-app-blueprint/` into your project with the `SKILL.md` and `references/project-structure.md` files. OpenCode discovers project skills under `.opencode/skills/`.
+### Flutter Scalable App Blueprint
+A Cubit-first Flutter architecture with GoRouter, repository isolation, responsive UI, caching, security, and a plan-before-code workflow.
 
-## Install globally
+- [Flutter skill](SKILL.md)
+- [Flutter project structure reference](references/project-structure.md)
+- [Flutter install guide](flutter-scalable-app-blueprint/README.md)
 
-Copy the skill directory to `~/.config/opencode/skills/flutter-scalable-app-blueprint/`.
+### Next.js Dashboard Craft
+A design-led workflow for building responsive Next.js dashboards with shadcn/ui, feature-based architecture, purposeful motion, and performance checks.
 
-Mention `@flutter-scalable-app-blueprint` in OpenCode to load it explicitly. The skill covers product planning before code, a Cubit-first feature architecture, GoRouter navigation, repository isolation, responsive design, caching, security, and verification.
+- [Next.js skill](skills/nextjs-dashboard-craft/SKILL.md)
+- [Next.js install guide](skills/nextjs-dashboard-craft/README.md)
+
+## Using a skill with an AI agent
+
+Copy the complete skill directory, including `SKILL.md` and its referenced files, into the agent's skill location. For example, OpenCode supports project skills under `.opencode/skills/<skill-id>/`; other agents may use different locations or require configuration. Check the target agent's documentation.
+
+The instructions are portable, but no single format is automatically discoverable by every AI agent. An agent that does not load skill folders can still use the skill by including its Markdown instructions in its project or agent context.
+
+## License
+
+No license has been added yet. Ask the repository owner before reusing or redistributing these materials.
